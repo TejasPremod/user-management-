@@ -1,0 +1,20 @@
+USERCARD
+Why do we use rel="noopener noreferrer" with target="_blank"?
+
+A:
+
+noopener prevents the newly opened tab from accessing or modifying the original page through window.opener, protecting against reverse tabnabbing attacks.
+noreferrer prevents the browser from sending referrer information to the opened website, improving privacy.
+Therefore, it is considered a security best practice whenever using target="_blank".
+
+using _blank it opens a new tab not in the existing tab
+Truncate is a feature in tailwind that shortens the wording and adds ...
+template literal has the same functionality of printing
+for ex
+const name = "Tejas";
+
+console.log("Hello " + name);
+
+output = Hello Tejas
+
+could also do console.log('Hello${name}'); 
