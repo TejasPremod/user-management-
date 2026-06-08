@@ -41,7 +41,7 @@ export const UserCard: React.FC<UserCardProps> = React.memo(({ user }) => {
 
           <Link
             to={`/user/${user.id}`}
-            className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-50 text-slate-400 hover:bg-violet-50 hover:text-violet-600 dark:bg-slate-850 dark:text-slate-500 dark:hover:bg-violet-950/30 dark:hover:text-violet-400 transition-all active:scale-90"
+            className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-50 text-slate-400 hover:bg-violet-50 hover:text-violet-600 dark:bg-slate-800 dark:text-slate-500 dark:hover:bg-violet-950/30 dark:hover:text-violet-400 transition-all active:scale-90"
             title="View Details"
           >
             <ArrowUpRight className="h-4.5 w-4.5" />
@@ -49,7 +49,7 @@ export const UserCard: React.FC<UserCardProps> = React.memo(({ user }) => {
         </div>
 
         {/* Contact list with icons */}
-        <div className="mt-5 space-y-2.5 text-sm text-slate-600 dark:text-slate-350">
+        <div className="mt-5 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
           <div className="flex items-center space-x-2.5 min-w-0">
             <Mail className="h-4 w-4 shrink-0 text-slate-400 dark:text-slate-500" />
             <a href={`mailto:${user.email}`} className="truncate hover:underline hover:text-violet-600 dark:hover:text-violet-400">

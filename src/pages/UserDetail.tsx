@@ -71,7 +71,7 @@ export const UserDetail: React.FC = () => {
           /* Premium loading layout */
           <div className="flex flex-col items-center justify-center py-20">
             <div className="h-10 w-10 animate-spin rounded-full border-4 border-violet-200 border-t-violet-600 dark:border-slate-800 dark:border-t-violet-400" />
-            <p className="mt-4 text-sm font-semibold text-slate-550 dark:text-slate-400 animate-pulse">
+            <p className="mt-4 text-sm font-semibold text-slate-500 dark:text-slate-400 animate-pulse">
               Retrieving user profile...
             </p>
           </div>
@@ -193,7 +193,7 @@ export const UserDetail: React.FC = () => {
                     href={`https://www.google.com/maps/search/?api=1&query=${user.address.geo.lat},${user.address.geo.lng}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center space-x-2 rounded-xl bg-slate-105 border border-slate-200 hover:border-slate-300 dark:border-slate-800 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:bg-slate-850 dark:text-slate-350 dark:hover:bg-slate-800 dark:hover:text-white transition-all active:scale-[0.98]"
+                    className="inline-flex w-full items-center justify-center space-x-2 rounded-xl bg-slate-100 border border-slate-200 hover:border-slate-300 dark:border-slate-800 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white transition-all active:scale-[0.98]"
                   >
                     <Map className="h-4 w-4 text-violet-500" />
                     <span>View on Google Maps</span>
@@ -214,20 +214,20 @@ export const UserDetail: React.FC = () => {
                   <span className="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider block">Company Name</span>
                   <div className="flex items-center space-x-2 mt-1">
                     <Briefcase className="h-4.5 w-4.5 text-slate-400 dark:text-slate-500" />
-                    <span className="text-sm font-bold text-slate-850 dark:text-slate-150">{user.company.name}</span>
+                    <span className="text-sm font-bold text-slate-800 dark:text-slate-200">{user.company.name}</span>
                   </div>
                 </div>
                 
                 <div>
                   <span className="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider block">Catch Phrase</span>
-                  <p className="text-sm italic text-slate-655 dark:text-slate-300 mt-1 font-medium">
+                  <p className="text-sm italic text-slate-600 dark:text-slate-300 mt-1 font-medium">
                     &ldquo;{user.company.catchPhrase}&rdquo;
                   </p>
                 </div>
 
                 <div>
                   <span className="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider block">Business Description</span>
-                  <p className="text-sm text-slate-600 dark:text-slate-350 mt-1 capitalize">
+                  <p className="text-sm text-slate-600 dark:text-slate-300 mt-1 capitalize">
                     {user.company.bs}
                   </p>
                 </div>

@@ -12,7 +12,7 @@ export const UserTable: React.FC<UserTableProps> = ({ users }) => {
     <div className="w-full overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 shadow-sm">
       <div className="overflow-x-auto">
         <table className="min-w-full divide-y divide-slate-200 dark:divide-slate-800">
-          <thead className="bg-slate-55/50 dark:bg-slate-900/60 text-slate-500 dark:text-slate-400">
+          <thead className="bg-slate-50/50 dark:bg-slate-900/60 text-slate-500 dark:text-slate-400">
             <tr>
               <th scope="col" className="px-6 py-4 text-left text-xs font-bold uppercase tracking-wider">
                 Name
@@ -49,7 +49,7 @@ export const UserTable: React.FC<UserTableProps> = ({ users }) => {
               return (
                 <tr
                   key={user.id}
-                  className="transition-colors hover:bg-slate-50/70 dark:hover:bg-slate-850/40 group"
+                  className="transition-colors hover:bg-slate-50/70 dark:hover:bg-slate-800/40 group"
                 >
                   <td className="whitespace-nowrap px-6 py-4.5">
                     <div className="flex items-center space-x-3.5">
@@ -70,7 +70,7 @@ export const UserTable: React.FC<UserTableProps> = ({ users }) => {
                       </div>
                     </div>
                   </td>
-                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-350">
+                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-300">
                     <div className="flex items-center space-x-1.5 min-w-0">
                       <Mail className="h-3.5 w-3.5 text-slate-400 dark:text-slate-500" />
                       <a href={`mailto:${user.email}`} className="hover:underline hover:text-violet-600 dark:hover:text-violet-400 truncate max-w-[160px]">
@@ -78,10 +78,10 @@ export const UserTable: React.FC<UserTableProps> = ({ users }) => {
                       </a>
                     </div>
                   </td>
-                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-350">
+                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-300">
                     {user.phone}
                   </td>
-                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-350">
+                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-300">
                     <div className="flex items-center space-x-1.5 min-w-0">
                       <Globe className="h-3.5 w-3.5 text-slate-400 dark:text-slate-500" />
                       <a
@@ -94,16 +94,16 @@ export const UserTable: React.FC<UserTableProps> = ({ users }) => {
                       </a>
                     </div>
                   </td>
-                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-350">
+                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-300">
                     {user.company.name}
                   </td>
-                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-350">
+                  <td className="whitespace-nowrap px-6 py-4.5 text-sm text-slate-600 dark:text-slate-300">
                     {user.address.city}
                   </td>
                   <td className="whitespace-nowrap px-6 py-4.5 text-right text-sm font-semibold">
                     <Link
                       to={`/user/${user.id}`}
-                      className="inline-flex items-center justify-center space-x-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs text-slate-500 hover:bg-violet-50 hover:text-violet-600 dark:border-slate-800 dark:bg-slate-850 dark:text-slate-400 dark:hover:bg-violet-950/30 dark:hover:text-violet-400 transition-all active:scale-95"
+                      className="inline-flex items-center justify-center space-x-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs text-slate-500 hover:bg-violet-50 hover:text-violet-600 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-violet-950/30 dark:hover:text-violet-400 transition-all active:scale-95"
                     >
                       <span>View</span>
                       <ArrowUpRight className="h-3 w-3" />

@@ -161,8 +161,8 @@ export const Dashboard: React.FC = () => {
           <ErrorState message={error} onRetry={() => loadUsers(true)} />
         ) : processedUsers.length === 0 ? (
           /* Visual empty state card */
-          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-200 bg-white py-16 px-4 text-center dark:border-slate-805 dark:bg-slate-900/40 max-w-lg mx-auto shadow-sm animate-fade-in">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-50 text-slate-400 dark:bg-slate-850 dark:text-slate-500">
+          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-200 bg-white py-16 px-4 text-center dark:border-slate-800 dark:bg-slate-900/40 max-w-lg mx-auto shadow-sm animate-fade-in">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-50 text-slate-400 dark:bg-slate-800 dark:text-slate-500">
               <UserX className="h-7 w-7" />
             </div>
             <h3 className="mt-5 text-lg font-bold text-slate-900 dark:text-white">No Users Found</h3>

@@ -15,7 +15,7 @@ export const ViewToggle: React.FC<ViewToggleProps> = ({ mode, onChange }) => {
         onClick={() => onChange('grid')}
         className={`flex items-center space-x-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold tracking-wide transition-all ${
           mode === 'grid'
-            ? 'bg-white text-violet-600 shadow-sm dark:bg-slate-850 dark:text-violet-400'
+            ? 'bg-white text-violet-600 shadow-sm dark:bg-slate-800 dark:text-violet-400'
             : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
         }`}
         aria-label="Grid View"
@@ -27,7 +27,7 @@ export const ViewToggle: React.FC<ViewToggleProps> = ({ mode, onChange }) => {
         onClick={() => onChange('table')}
         className={`flex items-center space-x-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold tracking-wide transition-all ${
           mode === 'table'
-            ? 'bg-white text-violet-600 shadow-sm dark:bg-slate-850 dark:text-violet-400'
+            ? 'bg-white text-violet-600 shadow-sm dark:bg-slate-800 dark:text-violet-400'
             : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
         }`}
         aria-label="Table View"

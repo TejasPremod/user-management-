@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-slate-400 hover:text-slate-655 dark:hover:text-slate-300 transition-colors"
+            className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors"
             title="GitHub (Code)"
           >
             <Code className="h-5 w-5" />
@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-slate-400 hover:text-slate-655 dark:hover:text-slate-300 transition-colors"
+            className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors"
             title="LinkedIn (Professional)"
           >
             <Briefcase className="h-5 w-5" />
@@ -31,7 +31,7 @@ export const Footer: React.FC = () => {
             href="https://google.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-slate-400 hover:text-slate-655 dark:hover:text-slate-300 transition-colors"
+            className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors"
             title="Website"
           >
             <Globe className="h-5 w-5" />

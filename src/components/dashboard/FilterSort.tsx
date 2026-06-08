@@ -38,11 +38,11 @@ export const FilterSort: React.FC<FilterSortProps> = ({
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {/* City Filter */}
         <div className="flex flex-col space-y-1">
-          <label className="text-xs font-semibold text-slate-500 dark:text-slate-450">Filter by City</label>
+          <label className="text-xs font-semibold text-slate-500 dark:text-slate-400">Filter by City</label>
           <select
             value={selectedCity}
             onChange={(e) => onCityChange(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-850 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
           >
             <option value="">All Cities</option>
             {cities.map((city) => (
@@ -55,11 +55,11 @@ export const FilterSort: React.FC<FilterSortProps> = ({
 
         {/* Company Filter */}
         <div className="flex flex-col space-y-1">
-          <label className="text-xs font-semibold text-slate-500 dark:text-slate-450">Filter by Company</label>
+          <label className="text-xs font-semibold text-slate-500 dark:text-slate-400">Filter by Company</label>
           <select
             value={selectedCompany}
             onChange={(e) => onCompanyChange(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-850 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
           >
             <option value="">All Companies</option>
             {companies.map((company) => (
@@ -72,11 +72,11 @@ export const FilterSort: React.FC<FilterSortProps> = ({
 
         {/* Sort Field */}
         <div className="flex flex-col space-y-1">
-          <label className="text-xs font-semibold text-slate-500 dark:text-slate-450">Sort by Field</label>
+          <label className="text-xs font-semibold text-slate-500 dark:text-slate-400">Sort by Field</label>
           <select
             value={sortField}
             onChange={(e) => onSortFieldChange(e.target.value as 'name' | 'username' | 'email')}
-            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-850 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none transition-all focus:border-violet-500 focus:ring-2 focus:ring-violet-500/10 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:focus:border-violet-400 dark:focus:ring-violet-400/10"
           >
             <option value="name">Name</option>
             <option value="username">Username</option>
@@ -88,7 +88,7 @@ export const FilterSort: React.FC<FilterSortProps> = ({
         <div className="flex items-end gap-2.5">
           <button
             onClick={onSortOrderToggle}
-            className="flex flex-1 items-center justify-center gap-2.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-semibold text-slate-700 transition-all duration-300 hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-850 dark:text-slate-350 dark:hover:bg-slate-800 dark:hover:text-white"
+            className="flex flex-1 items-center justify-center gap-2.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-semibold text-slate-700 transition-all duration-300 hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
             aria-label="Toggle Sort Order"
           >
             <ArrowUpDown className={`h-4.5 w-4.5 transition-transform duration-300 ${sortOrder === 'desc' ? 'rotate-180' : ''}`} />
